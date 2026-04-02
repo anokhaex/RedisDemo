@@ -1,0 +1,5 @@
+com\nk\redisdemo\controller\UserController.class
+com\nk\redisdemo\service\UserService.class
+com\nk\redisdemo\config\RedisConfig.class
+com\nk\redisdemo\entity\User.class
+com\nk\redisdemo\RedisDemoApplication.class
